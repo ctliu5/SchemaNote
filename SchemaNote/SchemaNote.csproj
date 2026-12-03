@@ -8,6 +8,7 @@
     <PublishReadyToRunShowWarnings>true</PublishReadyToRunShowWarnings>
 		<StaticWebAssetsEnabled>false</StaticWebAssetsEnabled>
 		<InvariantGlobalization>false</InvariantGlobalization>
+		<FileVersion>1.0.0.1</FileVersion>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
     <DefineConstants>TRACE</DefineConstants>
