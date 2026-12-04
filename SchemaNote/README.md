@@ -81,7 +81,7 @@ Overview 畫面提供三種匯出格式，匯出內容會依當前搜尋 / 標�
 本平台註記原理在於利用資料庫物件的[擴充屬性](https://docs.microsoft.com/sql/relational-databases/system-catalog-views/extended-properties-catalog-views-sys-extended-properties)
 
 # 注意事項
-- 建議使用SQL Server版本2008(含)以上，版本2005以下可使用另一套開源工具[DDC](https://blog.miniasp.com/post/2008/05/30/Useful-tools-Data-Dictionary-Creator)
+- 支援SQL Server版本2008(含)以上
 - 本平台僅異動擴充屬性，不能控制其他資料庫物件、結構
 - 目前只支援資料表(Table)、檢視表(View)這兩種物件
 - 目前尚未支援SSL的版本，連線字串傳送過程亦無受到保護，請於受保護的網路環境（e.g. 安全內網環境）使用
